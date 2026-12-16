@@ -1,0 +1,21 @@
+name: FallenKingdom-Expansion
+version: '$version'
+
+main: fr.fallenkingdom.fallenKingdomExpansion.FK
+api-version: '26.1.1'
+permissions:
+  op:
+    default: op
+
+commands:
+  give_item:
+    usage: /give_item
+    description: give custom item
+    permission: op
+  report:
+    usage: /report <bug|idea> <description>
+    description: Signaler un bug ou proposer une idée
+  pull:
+    usage: /pull
+    description: Récupérer les derniers commits du datapack
+    permission: op
